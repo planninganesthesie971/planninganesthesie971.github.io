@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 88 88">
+  <title>Planning anesth.</title>
+  <defs><clipPath id="tf"><rect width="88" height="88" rx="20"/></clipPath></defs>
+  <g clip-path="url(#tf)">
+    <rect width="88" height="88" fill="#EF9F27"/>
+    <rect x="0" y="12" width="88" height="10" fill="#E24B4A" opacity="0.85"/>
+    <rect x="0" y="52" width="88" height="10" fill="#E24B4A" opacity="0.85"/>
+    <rect x="14" y="0" width="10" height="88" fill="#639922" opacity="0.75"/>
+    <rect x="58" y="0" width="10" height="88" fill="#639922" opacity="0.75"/>
+    <rect x="0" y="34" width="88" height="4" fill="#FAEEDA" opacity="0.8"/>
+    <rect x="40" y="0" width="4" height="88" fill="#FAEEDA" opacity="0.8"/>
+  </g>
+  <rect x="22" y="24" width="44" height="42" rx="8" fill="#FFFFFF"/>
+  <path d="M22 32 A8 8 0 0 1 30 24 H58 A8 8 0 0 1 66 32 V35 H22 Z" fill="#A32D2D"/>
+  <rect x="32" y="19" width="4" height="10" rx="2" fill="#2C2C2A"/>
+  <rect x="52" y="19" width="4" height="10" rx="2" fill="#2C2C2A"/>
+  <g fill="#F1EFE8">
+    <rect x="27" y="40" width="9" height="8" rx="2"/><rect x="39.5" y="40" width="9" height="8" rx="2"/><rect x="52" y="40" width="9" height="8" rx="2"/>
+    <rect x="27" y="52" width="9" height="8" rx="2"/><rect x="52" y="52" width="9" height="8" rx="2"/>
+  </g>
+  <rect x="39.5" y="52" width="9" height="8" rx="2" fill="#A32D2D"/>
+</svg>

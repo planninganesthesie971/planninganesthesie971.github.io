@@ -1,0 +1,327 @@
+{
+ "maj": "2026-12-12T07:07-04:00",
+ "categories": [
+  {
+   "id": "garde",
+   "nom": "Gardes"
+  },
+  {
+   "id": "astreinte",
+   "nom": "Astreintes"
+  },
+  {
+   "id": "bloc",
+   "nom": "Bloc opératoire"
+  },
+  {
+   "id": "urgences",
+   "nom": "Urgences et SSPI"
+  },
+  {
+   "id": "mere",
+   "nom": "Mère-enfant"
+  },
+  {
+   "id": "consult",
+   "nom": "Consultations"
+  },
+  {
+   "id": "autres",
+   "nom": "PMA, IRM et USC"
+  }
+ ],
+ "postes": {
+  "UrgNuit": {
+   "long": "Garde urgences",
+   "court": "Garde urg.",
+   "cat": "garde",
+   "ordre": 0,
+   "g": "G. urg."
+  },
+  "GardeAG1": {
+   "long": "Garde urgences",
+   "court": "Garde urg.",
+   "cat": "garde",
+   "ordre": 1,
+   "g": "G. urg."
+  },
+  "GardeAG2": {
+   "long": "Garde urgences, 2e",
+   "court": "Garde urg. 2",
+   "cat": "garde",
+   "ordre": 2,
+   "g": "G. urg. 2"
+  },
+  "DemiGarde": {
+   "long": "Demi-garde",
+   "court": "½ garde",
+   "cat": "garde",
+   "ordre": 3,
+   "g": "Demi-garde"
+  },
+  "GardePPE": {
+   "long": "Garde obstétrique",
+   "court": "Garde obst.",
+   "cat": "garde",
+   "ordre": 4,
+   "g": "G. obst."
+  },
+  "AstGreffe": {
+   "long": "Astreinte greffe",
+   "court": "Ast. greffe",
+   "cat": "astreinte",
+   "ordre": 5,
+   "g": "A. greffe"
+  },
+  "AstPed": {
+   "long": "Astreinte pédiatrie",
+   "court": "Ast. pédia.",
+   "cat": "astreinte",
+   "ordre": 6,
+   "g": "A. pédia."
+  },
+  "A3": {
+   "long": "Bloc A3",
+   "court": "A3",
+   "cat": "bloc",
+   "ordre": 7,
+   "g": "A3"
+  },
+  "B2": {
+   "long": "Bloc B2",
+   "court": "B2",
+   "cat": "bloc",
+   "ordre": 8,
+   "g": "B2"
+  },
+  "B4B6": {
+   "long": "Bloc B4-B6",
+   "court": "B4-B6",
+   "cat": "bloc",
+   "ordre": 9,
+   "g": "B4-B6"
+  },
+  "D1A1": {
+   "long": "Bloc D1-A1",
+   "court": "D1-A1",
+   "cat": "bloc",
+   "ordre": 10,
+   "g": "D1-A1"
+  },
+  "Endo": {
+   "long": "Endoscopies",
+   "court": "Endo",
+   "cat": "bloc",
+   "ordre": 11,
+   "g": "Endo"
+  },
+  "UAV": {
+   "long": "UAV",
+   "court": "UAV",
+   "cat": "bloc",
+   "ordre": 12,
+   "g": "UAV"
+  },
+  "UAVForm": {
+   "long": "UAV, en doublure",
+   "court": "UAV doubl.",
+   "cat": "bloc",
+   "ordre": 13,
+   "g": "UAV doubl."
+  },
+  "UrgJour": {
+   "long": "Urgences",
+   "court": "Urg.",
+   "cat": "urgences",
+   "ordre": 14,
+   "g": "Urgences"
+  },
+  "SSPI": {
+   "long": "SSPI",
+   "court": "SSPI",
+   "cat": "urgences",
+   "ordre": 15,
+   "g": "SSPI"
+  },
+  "SDN": {
+   "long": "Salle de naissance",
+   "court": "SDN",
+   "cat": "mere",
+   "ordre": 16,
+   "g": "SDN"
+  },
+  "Gyneco": {
+   "long": "Gynécologie",
+   "court": "Gynéco",
+   "cat": "mere",
+   "ordre": 17,
+   "g": "Gynéco"
+  },
+  "Pedia": {
+   "long": "Pédiatrie",
+   "court": "Pédia.",
+   "cat": "mere",
+   "ordre": 18,
+   "g": "Pédia."
+  },
+  "Consult": {
+   "long": "Consultations",
+   "court": "Cs",
+   "cat": "consult",
+   "ordre": 19,
+   "g": "Consult."
+  },
+  "CsEtages": {
+   "long": "Avis dans les étages",
+   "court": "Étages",
+   "cat": "consult",
+   "ordre": 20,
+   "g": "Étages"
+  },
+  "CsPPE": {
+   "long": "Consultations mère-enfant",
+   "court": "Cs mère-enf.",
+   "cat": "consult",
+   "ordre": 21,
+   "g": "Cs M-E"
+  },
+  "MarieGalante": {
+   "long": "Marie-Galante",
+   "court": "Marie-Gal.",
+   "cat": "consult",
+   "ordre": 22,
+   "g": "Marie-Gal."
+  },
+  "PMA": {
+   "long": "PMA",
+   "court": "PMA",
+   "cat": "autres",
+   "ordre": 23,
+   "g": "PMA"
+  },
+  "IRMped": {
+   "long": "IRM pédiatrique",
+   "court": "IRM pédia.",
+   "cat": "autres",
+   "ordre": 24,
+   "g": "IRM pédia."
+  },
+  "PMA_CHSM_IRM": {
+   "long": "PMA, Marie-Galante ou IRM",
+   "court": "PMA / MG / IRM",
+   "cat": "autres",
+   "ordre": 25,
+   "g": "PMA·IRM·MG"
+  },
+  "USC1": {
+   "long": "USC",
+   "court": "USC",
+   "cat": "autres",
+   "ordre": 26,
+   "g": "USC"
+  },
+  "USC2": {
+   "long": "USC",
+   "court": "USC 2",
+   "cat": "autres",
+   "ordre": 27,
+   "g": "USC 2"
+  }
+ },
+ "mois": [
+  {
+   "id": "2026-11",
+   "nom": "Novembre 2026",
+   "debut": "2026-11-02",
+   "fin": "2026-12-06",
+   "statut": "publie",
+   "source": "manuel",
+   "fichier": "2026-11.json"
+  },
+  {
+   "id": "2027-01",
+   "nom": "Janvier 2027",
+   "debut": "2027-01-04",
+   "fin": "2027-01-31",
+   "statut": "a_venir",
+   "publication": "2026-12-14"
+  }
+ ],
+ "feries": [
+  "2026-01-01",
+  "2026-04-06",
+  "2026-05-01",
+  "2026-05-08",
+  "2026-05-14",
+  "2026-05-25",
+  "2026-05-27",
+  "2026-07-14",
+  "2026-07-21",
+  "2026-08-15",
+  "2026-11-01",
+  "2026-11-02",
+  "2026-11-11",
+  "2026-12-25",
+  "2027-01-01",
+  "2027-03-29",
+  "2027-05-01",
+  "2027-05-06",
+  "2027-05-08",
+  "2027-05-17",
+  "2027-05-27",
+  "2027-07-14",
+  "2027-07-21",
+  "2027-08-15",
+  "2027-11-01",
+  "2027-11-02",
+  "2027-11-11",
+  "2027-12-25"
+ ],
+ "noms": [
+  "ADOGNON",
+  "AISSA",
+  "APPOLON",
+  "BENGUERRAH",
+  "CACOYE",
+  "CATRIENS",
+  "CHOPIN",
+  "CORNEILLE",
+  "DABRICOT",
+  "DANGER",
+  "DECAESTECKER",
+  "DELEGLISE",
+  "DIYAMONA",
+  "DONOUMASSOU",
+  "DRAMÉ",
+  "FAURE",
+  "FEXIL",
+  "FITOUSSI",
+  "FOGANG",
+  "GRIMALDI",
+  "JOACHIM",
+  "JOSEPH",
+  "KHADROUCHE",
+  "LAGUETTE",
+  "LEVECQ",
+  "MARIN",
+  "MEZGHENNA",
+  "MIGUERES",
+  "MOUSSA DAOUDA",
+  "PETTINGER",
+  "POPOTTE",
+  "POPULO",
+  "RENOUX",
+  "ROBERT VALLI",
+  "ROLLÉ",
+  "SALLOUM",
+  "SAO CORDIEZ",
+  "SEMJEN",
+  "SERVAIS"
+ ],
+ "fusion": {
+  "PMA": "PMA_CHSM_IRM",
+  "IRMped": "PMA_CHSM_IRM",
+  "MarieGalante": "PMA_CHSM_IRM"
+ },
+ "saisie": "https://script.google.com/macros/s/AKfycby4kGOtlnDhper8Nnm3nxgKZLmntith_sfLcWGOiJQEjJ0DsfxN8ig67uWLxhiT0kCkFQ/exec"
+}
